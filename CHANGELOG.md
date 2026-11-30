@@ -1,4 +1,16 @@
 
+## 0.4.1 - 2026-11-30
+
+### Documentation
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Split query strings before decoding them
+- Compare equality filter values as scalars
+
+
+
 ## 0.4.0 - 2026-10-29
 
 ### Added
