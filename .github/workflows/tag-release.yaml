@@ -1,6 +1,9 @@
 name: Tag Release
 
 on:
+  push:
+    branches:
+      - master
   pull_request:
     types: [closed]
     branches:
@@ -8,6 +11,8 @@ on:
 
 permissions:
   contents: write
+  id-token: write
+  pull-requests: read
 
 jobs:
   tag-release:
